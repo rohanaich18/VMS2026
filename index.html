@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>VMS Concert Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Vivekananda Milan Sangha Concert 2026</h1>
+  <div class="sub">Singer: Ankita Bhattacharjee (Sa Re Ga Ma Pa)</div>
+</header>
+
+<main class="wrap">
+  <section class="left">
+    <h2>Choose your ticket</h2>
+    <div class="cards" id="categories"></div>
+
+    <div class="info">
+      <h3>How to pay (Manual bank transfer)</h3>
+      <p>Transfer the exact amount to the account below and then click <strong>"I've Paid"</strong> to download your ticket.</p>
+      <div class="bank">
+        <div><strong>Bank:</strong> State Bank of India — AMY Branch, Parsudih</div>
+        <div><strong>Account name:</strong> Pramathanagar Sarbajanin Sri Sri Durga & Kali Puja Committee</div>
+        <div><strong>A/c no:</strong> 10208016910</div>
+        <div><strong>IFSC:</strong> SBIN0006354</div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="right">
+    <div class="panel">
+      <h3>Your selection</h3>
+      <div id="selection">No selection</div>
+      <div class="price">Amount: ₹<span id="amount">0</span></div>
+      <label class="chk"><input type="checkbox" id="paidCheckbox"> I have transferred the amount</label>
+      <button id="paidBtn" class="btn" disabled>I've Paid — Download Ticket (PDF)</button>
+    </div>
+
+    <div class="panel small">
+      <h4>Event</h4>
+      <div>Date: 17 Jan 2026</div>
+      <div>Venue: Vivekananda Milan Sangha, Pramathanagar, Jamshedpur</div>
+    </div>
+
+    <div class="panel small">
+      <button id="adminLink" class="btn alt">Admin</button>
+      <div class="small">Admin password: VMS2026</div>
+    </div>
+  </aside>
+</main>
+
+<footer class="footer">Demo system — Replace with production validation for real events.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
